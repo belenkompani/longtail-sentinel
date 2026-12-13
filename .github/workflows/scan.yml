@@ -41,7 +41,14 @@ jobs:
             echo "board unchanged"
           else
             git commit -m "scan: refresh board ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-            git push
+            # The board is published by this job alone, but README/docs edits land on main
+            # while a scan is running, so the push can race. Rebase and retry instead of failing.
+            for attempt in 1 2 3; do
+              if git push; then break; fi
+              echo "push rejected — rebasing onto origin/main (attempt $attempt)"
+              git fetch origin main && git rebase origin/main || exit 1
+              if [ "$attempt" = 3 ]; then echo "push still rejected"; exit 1; fi
+            done
           fi
 
       - name: show the verdicts
