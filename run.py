@@ -41,7 +41,7 @@ def main() -> int:
         try:
             report = agent.run(limit=args.limit)
         except CoinGeckoError as exc:
-            print(f"coin Gecko unreachable: {exc}", file=sys.stderr)
+            print(f"CoinGecko unreachable: {exc}", file=sys.stderr)
             if not args.loop:
                 return 2
             time.sleep(60)
