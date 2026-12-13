@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Tail Sentinel — demo deck</title>
+<style>
+:root{color-scheme:dark;--bg:#080b10;--fg:#e9eef5;--dim:#8b98a5;--line:#1e2936;--accent:#4ec98a;--risk:#ff5c5c;--warn:#ffb454}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);
+  font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+section{position:fixed;inset:0;display:none;flex-direction:column;justify-content:center;
+  padding:0 12vw;background:radial-gradient(1200px 700px at 15% 10%,#101923 0%,var(--bg) 60%)}
+section.on{display:flex}
+.kicker{color:var(--accent);font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:64px;line-height:1.06;margin:0 0 18px;font-weight:650;letter-spacing:-.02em}
+h2{font-size:44px;line-height:1.15;margin:0 0 22px;font-weight:620;letter-spacing:-.015em}
+p{font-size:23px;color:#c3ccd6;max-width:22ch;margin:0 0 14px}
+.lead{font-size:27px;max-width:34ch;color:var(--fg)}
+.wide{max-width:56ch}
+ul{list-style:none;margin:26px 0 0;padding:0;font-size:21px;max-width:60ch}
+li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative;color:#cdd6e0}
+li::before{content:"→";position:absolute;left:0;color:var(--accent)}
+code{font:17px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#131c26;
+  padding:2px 7px;border-radius:5px;color:#a8d8bf}
+.term{margin-top:26px;background:#0c1218;border:1px solid var(--line);border-radius:10px;
+  padding:20px 22px;font:17px/1.7 ui-monospace,Menlo,Consolas,monospace;color:#cdd6e0;max-width:74ch}
+.term b{color:var(--accent);font-weight:600} .term i{color:var(--risk);font-style:normal}
+.flow{display:flex;align-items:center;gap:14px;margin-top:34px;flex-wrap:wrap}
+.box{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#0f1720;min-width:190px}
+.box span{display:block;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.box b{font-size:19px;font-weight:600}
+.arrow{color:var(--accent);font-size:26px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:26px;max-width:78ch}
+.shot{margin-top:10px;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:#080b10;height:600px;position:relative}
+.shot iframe{border:0;width:1440px;height:900px;transform:scale(.78);transform-origin:0 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:22px 24px;background:#0f1720}
+.card h3{margin:0 0 12px;font-size:22px} .card h3 em{font-style:normal;color:var(--accent)}
+.card ul{margin:0;font-size:18px} .card li{padding:9px 0 9px 26px;border-color:#18222d}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  font-size:15px;color:var(--dim);margin:22px 10px 0 0}
+.foot{position:absolute;bottom:34px;left:12vw;right:12vw;display:flex;justify-content:space-between;
+  color:var(--dim);font-size:14px}
+.risk{color:var(--risk)} .warn{color:var(--warn)} .ok{color:var(--accent)}
+</style></head><body>
+
+<section class="on">
+  <div class="kicker">Long Tail · AI Agents with Coingecko Data</div>
+  <h1>Long Tail Sentinel</h1>
+  <p class="lead">An agent that reads the Solana ledger before it trusts the chart.</p>
+  <div class="foot"><span>December 2026 · built during the build window</span><span>← → to advance</span></div>
+</section>
+
+<section>
+  <h2>A chart cannot tell you who owns the supply</h2>
+  <p class="wide">Price, volume and market cap describe trading. They say nothing about
+  the two things that actually hurt a long-tail buyer: someone can still <b>print</b>
+  supply, and someone can still <b>freeze</b> your account.</p>
+  <p class="wide">Both are one line in the token's mint account on Solana. Almost nobody reads it.</p>
+  <div class="foot"><span>the problem</span><span>2</span></div>
+</section>
+
+<section>
+  <h2>Two sources of truth, one brief</h2>
+  <ul>
+    <li><b>CoinGecko API</b> — the screening universe and every market figure</li>
+    <li><b>Solana RPC</b> — the live mint account: decimals, supply, mint authority, freeze authority</li>
+    <li>Each number in the output carries the URL of the request that produced it</li>
+    <li>The verdict comes from a published rule table, not from a language model</li>
+  </ul>
+  <div class="foot"><span>the idea</span><span>3</span></div>
+</section>
+
+<section>
+  <h2>The loop</h2>
+  <div class="flow">
+    <div class="box"><span>1 · screen</span><b>solana-ecosystem<br>markets</b></div><div class="arrow">→</div>
+    <div class="box"><span>2 · detail</span><b>coin metadata<br>+ mint address</b></div><div class="arrow">→</div>
+    <div class="box"><span>3 · verify</span><b>getAccountInfo<br>on Solana</b></div><div class="arrow">→</div>
+    <div class="box"><span>4 · decide</span><b>CLEAN / WATCH / RISK</b></div><div class="arrow">→</div>
+    <div class="box"><span>5 · publish</span><b>json · md · html</b></div>
+  </div>
+  <p class="wide" style="margin-top:34px">Runs unattended with <code>--loop 60</code>: a fresh, sourced brief every hour.</p>
+  <div class="foot"><span>architecture</span><span>4</span></div>
+</section>
+
+<section>
+  <h2>It runs anywhere</h2>
+  <div class="term">
+    <div>$ <b>python3 run.py --limit 6</b></div>
+    <div>&nbsp;</div>
+    <div>Generated 2026-12-13T02:14:13+00:00 UTC · RPC slot <b>480837144</b> · 218s run</div>
+    <div>Market: total mcap $1.77T (-2.2% 24h), 20,884 tracked assets</div>
+    <div>Screen: solana-ecosystem · rank 15–500 · volume ≥ $250,000 · 15 candidates, 11 not Solana-native</div>
+    <div>&nbsp;</div>
+    <div>  <span class="ok">CLEAN</span>  pump    rank 71 · vol/mcap 0.043 · mint revoked · freeze revoked</div>
+    <div>  <i>RISK</i>  sofid   rank 76 · vol/mcap 0.116 · mint live · freeze live · 0.2% from ATH</div>
+    <div>  <span class="ok">CLEAN</span>  jup     rank 79 · vol/mcap 0.062 · mint revoked · freeze revoked</div>
+    <div>  <i>RISK</i>  render  rank 86 · vol/mcap 0.026 · mint live · freeze live</div>
+    <div>&nbsp;</div>
+    <div>wrote: out/latest.json · out/brief-2026-12-13T021413.md · out/index.html</div>
+  </div>
+  <p class="wide" style="margin-top:22px">Python 3.10 standard library only — no packages to install.</p>
+  <div class="foot"><span>execution</span><span>5</span></div>
+</section>
+
+<section>
+  <h2>The board</h2>
+  <div class="shot"><iframe src="/out/index.html" title="live brief board"></iframe></div>
+  <p class="wide" style="margin-top:14px">One card per token: market figures from CoinGecko,
+  permissions from the ledger, flags in plain sentences, a source link on every card.</p>
+  <div class="foot"><span>the live output</span><span>6</span></div>
+</section>
+
+<section>
+  <h2>The contract</h2>
+  <div class="shot"><iframe src="/out/latest.json" title="machine readable brief"></iframe></div>
+  <p class="wide" style="margin-top:14px">The same run as JSON: a bot, a dashboard or a webhook
+  consumes it without scraping the HTML.</p>
+  <div class="foot"><span>machine readable</span><span>7</span></div>
+</section>
+
+<section>
+  <h2>Where each number comes from</h2>
+  <div class="cols">
+    <div class="card"><h3><em>CoinGecko</em> is used for</h3><ul>
+      <li>/coins/markets?category=solana-ecosystem</li>
+      <li>/coins/{id} — price, cap, volume, ATH, mint address</li>
+      <li>/search/trending — attention signal</li>
+      <li>/global — market context</li>
+    </ul></div>
+    <div class="card"><h3><em>Solana</em> is used for</h3><ul>
+      <li>getAccountInfo(jsonParsed) on the mint</li>
+      <li>decimals, supply, mint &amp; freeze authority</li>
+      <li>getSlot — the brief is timestamped onchain</li>
+      <li>Solscan link for independent confirmation</li>
+    </ul></div>
+  </div>
+  <div class="foot"><span>data and chain</span><span>8</span></div>
+</section>
+
+<section>
+  <h2>Grounded, not generated</h2>
+  <ul>
+    <li>Every metric stores the exact request URL — click through to the raw response</li>
+    <li>Every mint links to Solscan, so the ledger claim is checkable by a judge</li>
+    <li>The rule table is in the README: <code>mint_authority_live</code>, <code>freeze_authority_live</code>,
+      <code>thin_liquidity</code>, <code>violent_move</code>, <code>near_ath</code>, <code>trending_now</code></li>
+    <li>Two runs on the same data produce the same verdict</li>
+  </ul>
+  <div class="foot"><span>why it is trustworthy</span><span>7</span></div>
+</section>
+
+<section>
+  <h2>Ship it</h2>
+  <p class="lead">Repo, live board and the run log are linked in the submission.</p>
+  <div>
+    <span class="pill">github.com/belenkompani/longtail-sentinel</span>
+    <span class="pill">public · MIT · stdlib only</span>
+    <span class="pill">python3 run.py --limit 6</span>
+  </div>
+  <p class="wide" style="margin-top:30px">Data provided by the CoinGecko API.</p>
+  <div class="foot"><span>long tail sentinel</span><span>8</span></div>
+</section>
+
+<script>
+const s=[...document.querySelectorAll('section')];let i=0;
+const auto=Number(new URLSearchParams(location.search).get('auto')||0)*1000;
+function show(n){
+  i=Math.max(0,Math.min(s.length-1,n));
+  s.forEach((el,k)=>{
+    el.classList.toggle('on',k===i);
+    const num=el.querySelector('.foot span:last-child');
+    if(num)num.textContent=`${k+1} / ${s.length}`;
+  });
+}
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+addEventListener('click',()=>show(i+1));
+show(0);
+if(auto)setInterval(()=>show(i+1),auto);
+</script>
+</body></html>
