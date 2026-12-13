@@ -23,6 +23,17 @@ Locally: `python3 run.py --limit 6`, or `python3 -m http.server` to browse the o
 
 ![The same brief as JSON — the contract a bot or dashboard consumes](docs/screenshot-json.png)
 
+## Who it is for
+
+A Solana trader or long-tail researcher who buys tokens ranked outside the top 15. Before
+buying, that person opens four tabs: CoinGecko for price and volume, Solscan for the mint
+account, a chart for the all-time high, and a chat for "is the mint revoked". Sentinel does
+that pass in one run and prints a verdict with the reason. In the run on the live board:
+4 tokens checked — **pump** and **jup** CLEAN (mint and freeze authority both revoked),
+**sofid** and **render** RISK (both authorities still live, sofi also within 0.3% of its
+all-time high). Every figure links to the endpoint that produced it, so the verdict can be
+re-checked by hand in a minute instead of four tabs.
+
 ## What it does
 
 ```
