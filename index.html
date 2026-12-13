@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Tail Sentinel — Solana long-tail brief</title>
+<style>
+:root { color-scheme: dark; --bg:#0b0f14; --card:#131a22; --line:#1f2a36; --fg:#e6edf3; --dim:#8b98a5;
+        --risk:#ff5c5c; --warn:#ffb454; --ok:#4ec98a; --info:#5aa9ff; }
+* { box-sizing:border-box }
+body { margin:0; padding:32px 20px 64px; background:var(--bg); color:var(--fg);
+       font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+.wrap { max-width:1080px; margin:0 auto }
+h1 { font-size:28px; margin:0 0 6px }
+.sub { color:var(--dim); margin:0 0 22px }
+.strip { display:flex; gap:18px; flex-wrap:wrap; background:var(--card); border:1px solid var(--line);
+         border-radius:12px; padding:14px 18px; margin-bottom:26px }
+.strip div { display:flex; flex-direction:column }
+.strip span { color:var(--dim); font-size:12px; text-transform:uppercase; letter-spacing:.06em }
+.strip b { font-size:17px }
+.grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)) }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px }
+.card.risk { border-color:#5a2626 } .card.clean { border-color:#1f4d38 }
+.card header { display:flex; justify-content:space-between; align-items:baseline; gap:10px }
+.card h3 { margin:0; font-size:17px } .sym { color:var(--dim); font-size:13px }
+.verdict { font-size:12px; font-weight:700; letter-spacing:.08em }
+.card.risk .verdict { color:var(--risk) } .card.watch .verdict { color:var(--warn) }
+.card.clean .verdict { color:var(--ok) } .card.skip .verdict, .card.unverified .verdict { color:var(--dim) }
+.metrics { list-style:none; margin:12px 0; padding:0; display:grid; gap:2px 14px;
+           grid-template-columns:repeat(2,1fr); font-size:13px }
+.metrics li { display:flex; justify-content:space-between; border-bottom:1px dotted var(--line); padding:3px 0 }
+.metrics span { color:var(--dim) }
+.flags { list-style:none; margin:10px 0; padding:0; font-size:13px }
+.flags li { padding:3px 0 3px 10px; border-left:3px solid var(--info) }
+.flags li.risk { border-color:var(--risk) } .flags li.warn { border-color:var(--warn) }
+.flags li.ok { border-color:var(--ok) }
+footer { margin-top:12px; font-size:12px; color:var(--dim); word-break:break-word }
+a { color:var(--info); text-decoration:none } a:hover { text-decoration:underline }
+.method { margin-top:34px; color:var(--dim); font-size:13px }
+.method ol { padding-left:18px }
+</style></head><body><div class="wrap">
+<h1>Long Tail Sentinel</h1>
+<p class="sub">Autonomous due-diligence agent for the Solana long tail — CoinGecko data,
+verified against the Solana ledger. Generated 2026-12-13T02:14:13+00:00 UTC.</p>
+<div class="strip">
+  <div><span>total mcap</span><b>$1.77T</b></div>
+  <div><span>mcap 24h</span><b>-2.2%</b></div>
+  <div><span>assets tracked</span><b>20,884</b></div>
+  <div><span>rpc slot</span><b>480837144</b></div>
+  <div><span>tokens checked</span><b>4</b></div>
+</div>
+<div class="grid"><article class="card clean">
+  <header>
+    <h3>Pump.fun <span class="sym">pump</span></h3>
+    <span class="verdict">CLEAN</span>
+  </header>
+  <ul class="metrics">
+    <li><span>price</span><b>0.002372</b></li>
+    <li><span>rank</span><b>71</b></li>
+    <li><span>24h</span><b>+1.3%</b></li>
+    <li><span>7d</span><b>+8.0%</b></li>
+    <li><span>vol/mcap</span><b>0.043</b></li>
+    <li><span>from ATH</span><b>-73.1%</b></li>
+    <li><span>decimals</span><b>6</b></li>
+    <li><span>supply</span><b>8.173e+11</b></li>
+    <li><span>mint auth</span><b>revoked</b></li>
+    <li><span>freeze auth</span><b>revoked</b></li>
+  </ul>
+  <ul class="flags"><li class="ok">no flags under the documented rules</li></ul>
+  <footer>
+    <a href="https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn">mint on Solscan</a>
+    <a href="https://api.coingecko.com/api/v3/coins/pump-fun?localization=false&amp;tickers=false&amp;market_data=true&amp;community_data=true&amp;developer_data=false&amp;sparkline=false" rel="noopener" title="CoinGecko /coins/pump-fun">CoinGecko /coins/pump-fun</a> <a href="https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn" rel="noopener" title="Solana RPC getAccountInfo via https://solana-rpc.publicnode.com">Solana RPC getAccountInfo via https://solana-…</a>
+  </footer>
+</article><article class="card risk">
+  <header>
+    <h3>SoFiUSD <span class="sym">sofid</span></h3>
+    <span class="verdict">RISK</span>
+  </header>
+  <ul class="metrics">
+    <li><span>price</span><b>0.9993</b></li>
+    <li><span>rank</span><b>76</b></li>
+    <li><span>24h</span><b>-0.0%</b></li>
+    <li><span>7d</span><b>-0.0%</b></li>
+    <li><span>vol/mcap</span><b>0.116</b></li>
+    <li><span>from ATH</span><b>-0.2%</b></li>
+    <li><span>decimals</span><b>6</b></li>
+    <li><span>supply</span><b>6.127e+08</b></li>
+    <li><span>mint auth</span><b>live</b></li>
+    <li><span>freeze auth</span><b>live</b></li>
+  </ul>
+  <ul class="flags"><li class="risk"><b>mint_authority_live</b> — Mint authority ApCJFZLJa6ZKW5i599AQcsJbRuePvX9f8hLNzC6zq81t can still print supply.</li><li class="risk"><b>freeze_authority_live</b> — Freeze authority AJ7yvciE9bn1m1hrFBtKB1fS3K5eYfJwUoNk3nZDp1XS can freeze holder accounts.</li><li class="info"><b>near_ath</b> — Price is within 0.2% of its all-time high.</li></ul>
+  <footer>
+    <a href="https://solscan.io/token/APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS">mint on Solscan</a>
+    <a href="https://api.coingecko.com/api/v3/coins/sofiusd?localization=false&amp;tickers=false&amp;market_data=true&amp;community_data=true&amp;developer_data=false&amp;sparkline=false" rel="noopener" title="CoinGecko /coins/sofiusd">CoinGecko /coins/sofiusd</a> <a href="https://solscan.io/token/APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS" rel="noopener" title="Solana RPC getAccountInfo via https://solana-rpc.publicnode.com">Solana RPC getAccountInfo via https://solana-…</a>
+  </footer>
+</article><article class="card clean">
+  <header>
+    <h3>Jupiter <span class="sym">jup</span></h3>
+    <span class="verdict">CLEAN</span>
+  </header>
+  <ul class="metrics">
+    <li><span>price</span><b>0.2017</b></li>
+    <li><span>rank</span><b>79</b></li>
+    <li><span>24h</span><b>+3.5%</b></li>
+    <li><span>7d</span><b>+5.2%</b></li>
+    <li><span>vol/mcap</span><b>0.062</b></li>
+    <li><span>from ATH</span><b>-89.9%</b></li>
+    <li><span>decimals</span><b>6</b></li>
+    <li><span>supply</span><b>6.861e+09</b></li>
+    <li><span>mint auth</span><b>revoked</b></li>
+    <li><span>freeze auth</span><b>revoked</b></li>
+  </ul>
+  <ul class="flags"><li class="ok">no flags under the documented rules</li></ul>
+  <footer>
+    <a href="https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">mint on Solscan</a>
+    <a href="https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&amp;tickers=false&amp;market_data=true&amp;community_data=true&amp;developer_data=false&amp;sparkline=false" rel="noopener" title="CoinGecko /coins/jupiter-exchange-solana">CoinGecko /coins/jupiter-exchange-solana</a> <a href="https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN" rel="noopener" title="Solana RPC getAccountInfo via https://solana-rpc.publicnode.com">Solana RPC getAccountInfo via https://solana-…</a>
+  </footer>
+</article><article class="card risk">
+  <header>
+    <h3>Render <span class="sym">render</span></h3>
+    <span class="verdict">RISK</span>
+  </header>
+  <ul class="metrics">
+    <li><span>price</span><b>1.059</b></li>
+    <li><span>rank</span><b>86</b></li>
+    <li><span>24h</span><b>-0.1%</b></li>
+    <li><span>7d</span><b>+4.6%</b></li>
+    <li><span>vol/mcap</span><b>0.026</b></li>
+    <li><span>from ATH</span><b>-92.2%</b></li>
+    <li><span>decimals</span><b>8</b></li>
+    <li><span>supply</span><b>4.874e+08</b></li>
+    <li><span>mint auth</span><b>live</b></li>
+    <li><span>freeze auth</span><b>live</b></li>
+  </ul>
+  <ul class="flags"><li class="risk"><b>mint_authority_live</b> — Mint authority CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc can still print supply.</li><li class="risk"><b>freeze_authority_live</b> — Freeze authority 3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5 can freeze holder accounts.</li></ul>
+  <footer>
+    <a href="https://solscan.io/token/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof">mint on Solscan</a>
+    <a href="https://api.coingecko.com/api/v3/coins/render-token?localization=false&amp;tickers=false&amp;market_data=true&amp;community_data=true&amp;developer_data=false&amp;sparkline=false" rel="noopener" title="CoinGecko /coins/render-token">CoinGecko /coins/render-token</a> <a href="https://solscan.io/token/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof" rel="noopener" title="Solana RPC getAccountInfo via https://solana-rpc.publicnode.com">Solana RPC getAccountInfo via https://solana-…</a>
+  </footer>
+</article></div>
+<div class="method">
+  <b>How this brief is produced</b>
+  <ol>
+    <li>Screen the <code>solana-ecosystem</code> category on CoinGecko; drop stables, wrappers and majors;
+        keep rank 15–500 with 24h volume
+        above $250,000.</li>
+    <li>Pull full CoinGecko metadata and the Solana mint address for each candidate.</li>
+    <li>Read the mint account from a Solana RPC node: decimals, supply, mint authority, freeze authority.</li>
+    <li>Apply the documented rules and label CLEAN / WATCH / RISK. Every figure links to its source.</li>
+  </ol>
+  <p>Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>.</p>
+</div>
+</div></body></html>

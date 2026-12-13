@@ -1,0 +1,2 @@
+# Long Tail Sentinel runs on the Python 3.10+ standard library only.
+# No third-party dependencies to install.
