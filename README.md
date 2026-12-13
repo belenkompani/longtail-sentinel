@@ -153,6 +153,10 @@ but nowhere in market data.
   client walks a list of public RPC endpoints and keeps the first that answers.
 * **Autonomous.** `--loop` turns it into a watcher that republishes the brief on a
   cadence; the JSON is a stable contract for a dashboard, a bot or a webhook.
+* **Honest about its own clock.** The live board is republished by a GitHub Actions
+  workflow — tests, then `run.py`, then commit — on a two-hour cron. GitHub's scheduler
+  can delay cron runs on a young repository, so the timestamp printed on the board, not
+  the schedule, is the evidence of what last ran.
 * **Honest about the free-tier boundary.** Holder concentration would come from
   `getTokenLargestAccounts`, which public RPC endpoints gate as an indexed request
   (publicnode asks for a personal token, mainnet-beta answers HTTP 429 for that method,
