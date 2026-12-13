@@ -168,13 +168,17 @@ but nowhere in market data.
 ## Repository layout
 
 ```
-run.py                 CLI entry point
-sentinel/cg.py         CoinGecko client + Source records
-sentinel/solana.py     Solana RPC client with endpoint failover
-sentinel/agent.py      screen → verify → explain pipeline and the rule table
-sentinel/report.py     Markdown + self-contained HTML renderers
-out/                   generated briefs (git-ignored)
-docs/                  screenshots used by this README
+run.py                     CLI entry point
+sentinel/cg.py             CoinGecko client + Source records
+sentinel/solana.py         Solana RPC client with endpoint failover
+sentinel/agent.py          screen → verify → explain pipeline and the rule table
+sentinel/report.py         Markdown + self-contained HTML renderers
+tests/test_rules.py        offline rule-table tests — no network, no keys
+index.html                 the GitHub Pages board (a copy of out/index.html)
+out/                       generated briefs; only index.html and latest.json are
+                           committed (the live board), the rest is git-ignored
+docs/                      demo video, deck, and the screenshots used here
+.github/workflows/scan.yml tests → run.py → commit the board, on a two-hour cron
 ```
 
 ## Built for Long Tail
