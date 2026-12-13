@@ -84,7 +84,7 @@ code{font:17px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#1
 
 <section>
   <h2>It runs anywhere</h2>
-  <div class="term">
+  <div class="term" id="term">
     <div>$ <b>python3 run.py --limit 6</b></div>
     <div>&nbsp;</div>
     <div>Generated 2026-12-13T02:14:13+00:00 UTC · RPC slot <b>480837144</b> · 218s run</div>
@@ -160,6 +160,40 @@ code{font:17px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#1
   <p class="wide" style="margin-top:30px">Data provided by the CoinGecko API.</p>
   <div class="foot"><span>long tail sentinel</span><span>8</span></div>
 </section>
+
+<script>
+// Keep the terminal slide showing the same run as the board slide: render it from the brief.
+(function () {
+  const hum = v => v == null ? '—' : v >= 1e12 ? (v / 1e12).toFixed(2) + 'T'
+    : v >= 1e9 ? (v / 1e9).toFixed(2) + 'B' : v >= 1e6 ? (v / 1e6).toFixed(2) + 'M'
+      : Math.round(v).toLocaleString('en-US');
+  fetch('/out/latest.json').then(r => r.ok ? r.json() : null).then(d => {
+    const t = document.getElementById('term');
+    if (!t || !d || !Array.isArray(d.findings) || !d.findings.length) return;
+    const mc = d.market_context || {}, sc = d.screen || {}, L = [];
+    L.push('<div>$ <b>python3 run.py --limit ' + d.findings.length + '</b></div><div>&nbsp;</div>');
+    L.push('<div>Generated ' + d.generated_at + ' UTC · RPC slot <b>' + d.rpc_slot + '</b> · ' + Math.round(d.duration_s) + 's run</div>');
+    L.push('<div>Market: total mcap $' + hum(mc.total_mcap_usd) + ' ' +
+      '(' + (mc.mcap_change_24h > 0 ? '+' : '') + (mc.mcap_change_24h || 0).toFixed(1) + '% 24h), ' +
+      hum(mc.active_cryptocurrencies) + ' tracked assets</div>');
+    L.push('<div>Screen: ' + sc.category + ' · rank ' + sc.rank_window[0] + '–' + sc.rank_window[1] +
+      ' · volume ≥ $' + Number(sc.min_volume_usd).toLocaleString('en-US') + ' · ' + sc.candidates +
+      ' candidates, ' + sc.excluded_non_native + ' not Solana-native</div><div>&nbsp;</div>');
+    for (const f of d.findings) {
+      const o = f.onchain || {}, bits = ['rank ' + f.rank, 'vol/mcap ' + (f.liquidity_ratio || 0).toFixed(3),
+        'mint ' + (o.mint_authority ? 'live' : 'revoked'), 'freeze ' + (o.freeze_authority ? 'live' : 'revoked')];
+      const ath = (f.flags || []).find(x => x.code === 'near_ath');
+      if (ath) { const p = String(ath.detail).match(/[\d.]+%/); if (p) bits.push(p[0] + ' from ATH'); }
+      const tag = f.verdict === 'CLEAN' ? '<span class="ok">CLEAN</span>'
+        : f.verdict === 'RISK' ? '<i>RISK</i>' : f.verdict;
+      L.push('<div>  ' + tag + '  ' + String(f.symbol || '').padEnd(7) + '  ' + bits.join(' · ') + '</div>');
+    }
+    const stamp = String(d.generated_at).replace(/(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2}).*/, '$1-$2-$3T$4$5$6');
+    L.push('<div>&nbsp;</div><div>wrote: out/latest.json · out/brief-' + stamp + '.md · out/index.html</div>');
+    t.innerHTML = L.join('\n');
+  }).catch(() => { });
+})();
+</script>
 
 <script>
 const s=[...document.querySelectorAll('section')];let i=0;
