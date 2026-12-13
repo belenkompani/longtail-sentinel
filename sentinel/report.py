@@ -218,7 +218,9 @@ verified against the Solana ledger. Generated {html.escape(report['generated_at'
     <li>Read the mint account from a Solana RPC node: decimals, supply, mint authority, freeze authority.</li>
     <li>Apply the documented rules and label CLEAN / WATCH / RISK. Every figure links to its source.</li>
   </ol>
-  <p>Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>.</p>
+  <p>Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>.
+     <a href="docs/demo.html">Watch the 1:55 demo</a> &middot;
+     <a href="https://github.com/belenkompani/longtail-sentinel">source code</a></p>
 </div>
 </div></body></html>"""
 
