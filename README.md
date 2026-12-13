@@ -93,7 +93,7 @@ a free Demo key raises the ceiling and makes `--loop` comfortable.
 ### Tests
 
 ```bash
-python3 -m unittest discover -s tests -v     # 11 tests, offline, no API keys
+python3 -m unittest discover -s tests -v     # 12 tests, offline, no API keys
 ```
 
 They cover the rule table (live mint authority → RISK, revoked authorities + healthy
