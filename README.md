@@ -142,6 +142,13 @@ but nowhere in market data.
   client walks a list of public RPC endpoints and keeps the first that answers.
 * **Autonomous.** `--loop` turns it into a watcher that republishes the brief on a
   cadence; the JSON is a stable contract for a dashboard, a bot or a webhook.
+* **Honest about the free-tier boundary.** Holder concentration would come from
+  `getTokenLargestAccounts`, which public RPC endpoints gate as an indexed request
+  (publicnode asks for a personal token, mainnet-beta answers HTTP 429 for that method,
+  ankr and dRPC need a paid key), and CoinGecko's holder endpoints are Pro-only. Rather
+  than print a column that is usually unknown, the agent reports the permissions the
+  free ledger does expose — mint authority, freeze authority, decimals, supply — and
+  marks anything it could not read `UNVERIFIED` instead of guessing.
 
 ## Repository layout
 
