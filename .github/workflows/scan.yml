@@ -1,0 +1,48 @@
+name: scan
+
+# The agent runs itself: CoinGecko screen + Solana mint verification, then the
+# board on GitHub Pages is republished from the fresh output. No API key needed.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "sentinel/**"
+      - "run.py"
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: offline tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: run the agent
+        run: python3 run.py --limit 6 --out out
+
+      - name: republish the board
+        run: |
+          cp out/index.html index.html
+          git config user.name "longtail-sentinel"
+          git config user.email "agent@users.noreply.github.com"
+          git add index.html out/index.html out/latest.json
+          if git diff --cached --quiet; then
+            echo "board unchanged"
+          else
+            git commit -m "scan: refresh board ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            git push
+          fi
+
+      - name: show the verdicts
+        run: python3 -c "import json; d=json.load(open('out/latest.json')); print(d['generated_at'], 'slot', d['rpc_slot']); [print(f\"{c['symbol']:>8} {c['verdict']:<6} {', '.join(c['flags']) or '-'}\") for c in d['findings']]"
