@@ -23,6 +23,7 @@ code{font:17px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#1
 .term{margin-top:26px;background:#0c1218;border:1px solid var(--line);border-radius:10px;
   padding:20px 22px;font:17px/1.7 ui-monospace,Menlo,Consolas,monospace;color:#cdd6e0;max-width:74ch}
 .term b{color:var(--accent);font-weight:600} .term i{color:var(--risk);font-style:normal}
+.term .dim{color:var(--dim);font-size:15px}
 .flow{display:flex;align-items:center;gap:14px;margin-top:34px;flex-wrap:wrap}
 .box{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#0f1720;min-width:190px}
 .box span{display:block;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
@@ -87,6 +88,7 @@ code{font:17px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#1
   <div class="term" id="term">
     <div>$ <b>python3 run.py --limit 4</b></div>
     <div>&nbsp;</div>
+    <div class="dim">sample run — the live values are read from out/latest.json</div>
     <div>Generated 2026-12-13T05:23:55+00:00 UTC · RPC slot <b>480890542</b> · 295s run</div>
     <div>Market: total mcap $1.78T (-1.4% 24h), 20,884 tracked assets</div>
     <div>Screen: solana-ecosystem · rank 15–500 · volume ≥ $250,000 · 15 candidates, 11 not Solana-native</div>
