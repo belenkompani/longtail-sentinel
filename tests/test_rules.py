@@ -154,6 +154,15 @@ class TestRendering(unittest.TestCase):
         self.assertEqual(_human(20884), "20,884")
         self.assertEqual(_human(None), "—")
 
+    def test_supply_is_human_readable_on_the_board(self):
+        # A token supply of 81.7 billion used to render as 8.173e+10 on the cards.
+        finding = sentinel_with(None, None).verify(ROW).as_dict()
+        finding["onchain"]["supply"] = 81_728_623_667.957
+        html = to_html(dict(self.REPORT, findings=[finding]))
+        self.assertIn("81.73B", html)
+        self.assertNotIn("e+10", html)
+        self.assertNotIn("e+11", html)
+
     def test_source_labels_stay_short(self):
         self.assertEqual(_short("CoinGecko /coins/pump-fun?localization=false&tickers=false"),
                          "CoinGecko /coins/pump-fun")
