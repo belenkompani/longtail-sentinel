@@ -45,4 +45,4 @@ jobs:
           fi
 
       - name: show the verdicts
-        run: python3 -c "import json; d=json.load(open('out/latest.json')); print(d['generated_at'], 'slot', d['rpc_slot']); [print(f\"{c['symbol']:>8} {c['verdict']:<6} {', '.join(c['flags']) or '-'}\") for c in d['findings']]"
+        run: python3 -c "import json; d=json.load(open('out/latest.json')); print(d['generated_at'], 'slot', d['rpc_slot']); [print(f\"{c['symbol']:>8} {c['verdict']:<6} {', '.join(x['code'] for x in c['flags']) or '-'}\") for c in d['findings']]"
