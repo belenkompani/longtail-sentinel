@@ -94,7 +94,7 @@ def to_markdown(report: dict) -> str:
         chain = f.get("onchain") or {}
         if chain:
             lines.append(
-                f"- Onchain: decimals {chain.get('decimals')}, supply {_fmt(chain.get('supply'))}, "
+                f"- Onchain: decimals {chain.get('decimals')}, supply {_human(chain.get('supply'))}, "
                 f"mint authority `{chain.get('mint_authority') or 'revoked'}`, "
                 f"freeze authority `{chain.get('freeze_authority') or 'revoked'}`"
             )
@@ -147,7 +147,7 @@ def to_html(report: dict) -> str:
     <li><span>vol/mcap</span><b>{_fmt(f.get('liquidity_ratio'), '{:.3f}')}</b></li>
     <li><span>from ATH</span><b>{_pct(f.get('ath_change'))}</b></li>
     <li><span>decimals</span><b>{chain.get('decimals', '—')}</b></li>
-    <li><span>supply</span><b>{_fmt(chain.get('supply'))}</b></li>
+    <li><span>supply</span><b>{_human(chain.get('supply'))}</b></li>
     <li><span>mint auth</span><b>{'live' if chain.get('mint_authority') else 'revoked'}</b></li>
     <li><span>freeze auth</span><b>{'live' if chain.get('freeze_authority') else 'revoked'}</b></li>
   </ul>
