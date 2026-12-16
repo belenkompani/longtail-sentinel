@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T09:05:39+00:00",
-  "duration_s": 400.217308,
+  "generated_at": "2026-12-16T10:58:05+00:00",
+  "duration_s": 478.194497,
   "network": "solana",
-  "rpc_slot": 482150922,
+  "rpc_slot": 482182290,
   "market_context": {
-    "total_mcap_usd": 1671405727951.4944,
-    "mcap_change_24h": -1.4173849500585964,
-    "active_cryptocurrencies": 20806,
+    "total_mcap_usd": 1657405070784.1272,
+    "mcap_change_24h": -2.8094539163682675,
+    "active_cryptocurrencies": 20767,
     "source": {
       "label": "CoinGecko /global",
       "url": "https://api.coingecko.com/api/v3/global"
@@ -34,14 +34,14 @@
       "symbol": "pump",
       "name": "Pump.fun",
       "rank": 69,
-      "price_usd": 0.00231224,
-      "market_cap": 806569399,
-      "volume_24h": 72359568,
-      "liquidity_ratio": 0.08971276134417294,
-      "change_24h": 1.24837,
-      "change_7d": -2.6232,
-      "change_30d": -19.5964,
-      "ath_change": -73.78145,
+      "price_usd": 0.00231506,
+      "market_cap": 807515809,
+      "volume_24h": 69641586,
+      "liquidity_ratio": 0.08624176173868567,
+      "change_24h": 0.28181,
+      "change_7d": -3.8451,
+      "change_30d": -20.5391,
+      "ath_change": -73.7494,
       "mint_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "platforms": [
         "solana"
@@ -50,7 +50,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
         "decimals": 6,
-        "supply": 816674483119.5391,
+        "supply": 816665356442.6003,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
@@ -72,15 +72,15 @@
       "coin_id": "sofiusd",
       "symbol": "sofid",
       "name": "SoFiUSD",
-      "rank": 75,
-      "price_usd": 0.999996,
-      "market_cap": 710528029,
-      "volume_24h": 123789868,
-      "liquidity_ratio": 0.1742223571028188,
-      "change_24h": 0.11164,
-      "change_7d": 0.0554,
-      "change_30d": 0.0548,
-      "ath_change": -0.17557,
+      "rank": 74,
+      "price_usd": 0.999192,
+      "market_cap": 711908438,
+      "volume_24h": 121584592,
+      "liquidity_ratio": 0.17078683930418592,
+      "change_24h": 0.00085,
+      "change_7d": 0.1343,
+      "change_30d": 0.1385,
+      "ath_change": -0.25585,
       "mint_address": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
       "platforms": [
         "ethereum",
@@ -109,7 +109,7 @@
         {
           "code": "near_ath",
           "severity": "info",
-          "detail": "Price is within 0.2% of its all-time high."
+          "detail": "Price is within 0.3% of its all-time high."
         }
       ],
       "verdict": "RISK",
@@ -129,14 +129,14 @@
       "symbol": "jup",
       "name": "Jupiter",
       "rank": 82,
-      "price_usd": 0.181809,
-      "market_cap": 603491286,
-      "volume_24h": 38305841,
-      "liquidity_ratio": 0.06347372677722475,
-      "change_24h": -0.45871,
-      "change_7d": -8.4798,
-      "change_30d": -30.7359,
-      "ath_change": -90.90961,
+      "price_usd": 0.181936,
+      "market_cap": 604058498,
+      "volume_24h": 37881294,
+      "liquidity_ratio": 0.06271130052043403,
+      "change_24h": -0.41494,
+      "change_7d": -9.3179,
+      "change_30d": -30.6757,
+      "ath_change": -90.90326,
       "mint_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "platforms": [
         "solana",
@@ -146,7 +146,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
         "decimals": 6,
-        "supply": 6861485325.681856,
+        "supply": 6861485325.68039,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
@@ -168,15 +168,15 @@
       "coin_id": "render-token",
       "symbol": "render",
       "name": "Render",
-      "rank": 86,
-      "price_usd": 0.971543,
-      "market_cap": 540736508,
-      "volume_24h": 22420035,
-      "liquidity_ratio": 0.04146203311280769,
-      "change_24h": -0.89628,
-      "change_7d": -8.7694,
-      "change_30d": -29.744,
-      "ath_change": -92.82183,
+      "rank": 87,
+      "price_usd": 0.972477,
+      "market_cap": 541367085,
+      "volume_24h": 22185133,
+      "liquidity_ratio": 0.0409798334895074,
+      "change_24h": -1.07265,
+      "change_7d": -9.7285,
+      "change_30d": -29.6169,
+      "ath_change": -92.81493,
       "mint_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
       "platforms": [
         "ethereum",
@@ -186,7 +186,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
         "decimals": 8,
-        "supply": 487318329.24673486,
+        "supply": 487317674.33459353,
         "mint_authority": "CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc",
         "freeze_authority": "3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5",
         "explorer": "https://solscan.io/token/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof"
@@ -218,14 +218,9 @@
   ],
   "trending": [
     {
-      "name": "Hyperliquid",
-      "symbol": "HYPE",
-      "rank": 10
-    },
-    {
-      "name": "Bittensor",
-      "symbol": "TAO",
-      "rank": 42
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "rank": 14
     },
     {
       "name": "Bitcoin",
@@ -233,39 +228,44 @@
       "rank": 1
     },
     {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "rank": 60
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "rank": 10
+    },
+    {
+      "name": "Frax (prev. FXS)",
+      "symbol": "FRAX",
+      "rank": 425
+    },
+    {
       "name": "Solana",
       "symbol": "SOL",
       "rank": 7
     },
     {
-      "name": "Zcash",
-      "symbol": "ZEC",
-      "rank": 11
+      "name": "Starknet",
+      "symbol": "STRK",
+      "rank": 106
     },
     {
-      "name": "Pi Network",
-      "symbol": "PI",
-      "rank": 82
+      "name": "Power Protocol",
+      "symbol": "POWER",
+      "rank": 409
     },
     {
-      "name": "Pearl",
-      "symbol": "PEARL",
-      "rank": 79
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "rank": 3
     },
     {
-      "name": "Ondo",
-      "symbol": "ONDO",
-      "rank": 64
-    },
-    {
-      "name": "Internet Computer",
-      "symbol": "ICP",
-      "rank": 71
-    },
-    {
-      "name": "World Liberty Financial",
-      "symbol": "WLFI",
-      "rank": 156
+      "name": "Pons",
+      "symbol": "PONS",
+      "rank": 231
     }
   ]
 }
