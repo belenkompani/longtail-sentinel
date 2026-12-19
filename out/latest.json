@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T18:49:51+00:00",
-  "duration_s": 189.862584,
+  "generated_at": "2026-12-19T20:43:57+00:00",
+  "duration_s": 297.770108,
   "network": "solana",
-  "rpc_slot": 483508715,
+  "rpc_slot": 483540771,
   "market_context": {
-    "total_mcap_usd": 1770643088563.5408,
-    "mcap_change_24h": -0.7301799087367374,
+    "total_mcap_usd": 1767530212977.159,
+    "mcap_change_24h": -0.8519107002185018,
     "active_cryptocurrencies": 20702,
     "source": {
       "label": "CoinGecko /global",
@@ -34,14 +34,14 @@
       "symbol": "pump",
       "name": "Pump.fun",
       "rank": 67,
-      "price_usd": 0.00287678,
-      "market_cap": 1001948271,
-      "volume_24h": 69724497,
-      "liquidity_ratio": 0.06958891892733253,
-      "change_24h": 5.88188,
-      "change_7d": 22.0872,
-      "change_30d": 7.9366,
-      "ath_change": -67.38011,
+      "price_usd": 0.00287895,
+      "market_cap": 1002336502,
+      "volume_24h": 65371953,
+      "liquidity_ratio": 0.06521956735044655,
+      "change_24h": 4.83631,
+      "change_7d": 24.0323,
+      "change_30d": 7.0003,
+      "ath_change": -67.35546,
       "mint_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "platforms": [
         "solana"
@@ -50,7 +50,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
         "decimals": 6,
-        "supply": 816108523415.0995,
+        "supply": 816090129851.9763,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
@@ -73,14 +73,14 @@
       "symbol": "sofid",
       "name": "SoFiUSD",
       "rank": 77,
-      "price_usd": 0.999484,
-      "market_cap": 711637446,
-      "volume_24h": 150849840,
-      "liquidity_ratio": 0.21197569190309304,
-      "change_24h": 0.01607,
-      "change_7d": -0.0059,
-      "change_30d": 0.0061,
-      "ath_change": -0.22669,
+      "price_usd": 0.999467,
+      "market_cap": 711598797,
+      "volume_24h": 140494393,
+      "liquidity_ratio": 0.19743483770954154,
+      "change_24h": 0.00318,
+      "change_7d": 0.0055,
+      "change_30d": 0.0284,
+      "ath_change": -0.22836,
       "mint_address": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
       "platforms": [
         "ethereum",
@@ -128,15 +128,15 @@
       "coin_id": "jupiter-exchange-solana",
       "symbol": "jup",
       "name": "Jupiter",
-      "rank": 80,
-      "price_usd": 0.198505,
-      "market_cap": 658911027,
-      "volume_24h": 29699245,
-      "liquidity_ratio": 0.04507322503801412,
-      "change_24h": -0.83868,
-      "change_7d": 1.9061,
-      "change_30d": -23.2116,
-      "ath_change": -90.07482,
+      "rank": 79,
+      "price_usd": 0.200323,
+      "market_cap": 664955614,
+      "volume_24h": 29745040,
+      "liquidity_ratio": 0.04473236915930452,
+      "change_24h": 0.17637,
+      "change_7d": 0.0798,
+      "change_30d": -21.6795,
+      "ath_change": -89.98392,
       "mint_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "platforms": [
         "solana",
@@ -146,7 +146,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
         "decimals": 6,
-        "supply": 6861485318.052356,
+        "supply": 6861485318.052355,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
@@ -169,14 +169,14 @@
       "symbol": "render",
       "name": "Render",
       "rank": 87,
-      "price_usd": 1.075,
-      "market_cap": 598003834,
-      "volume_24h": 19517754,
-      "liquidity_ratio": 0.03263817535992587,
-      "change_24h": 1.46669,
-      "change_7d": 0.2812,
-      "change_30d": -22.7151,
-      "ath_change": -92.05935,
+      "price_usd": 1.078,
+      "market_cap": 600078206,
+      "volume_24h": 18863253,
+      "liquidity_ratio": 0.03143465770193294,
+      "change_24h": 2.46953,
+      "change_7d": 2.2827,
+      "change_30d": -22.6643,
+      "ath_change": -92.03324,
       "mint_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
       "platforms": [
         "ethereum",
@@ -186,7 +186,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
         "decimals": 8,
-        "supply": 487153894.74390537,
+        "supply": 487153797.8558838,
         "mint_authority": "CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc",
         "freeze_authority": "3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5",
         "explorer": "https://solscan.io/token/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof"
@@ -218,34 +218,19 @@
   ],
   "trending": [
     {
-      "name": "NATIX Network",
-      "symbol": "NATIX",
-      "rank": 826
-    },
-    {
-      "name": "Morpho",
-      "symbol": "MORPHO",
-      "rank": 58
-    },
-    {
-      "name": "Aero",
-      "symbol": "AERO",
-      "rank": 116
-    },
-    {
-      "name": "Bittensor",
-      "symbol": "TAO",
-      "rank": 40
-    },
-    {
       "name": "Starknet",
       "symbol": "STRK",
       "rank": 111
     },
     {
-      "name": "SkyAI",
-      "symbol": "SKYAI",
-      "rank": 292
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "rank": 822
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "rank": 54
     },
     {
       "name": "Bitcoin",
@@ -253,19 +238,34 @@
       "rank": 1
     },
     {
-      "name": "Initia",
-      "symbol": "INIT",
-      "rank": 323
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "rank": 40
     },
     {
-      "name": "STONK",
-      "symbol": "STONK",
-      "rank": 398
+      "name": "Pons",
+      "symbol": "PONS",
+      "rank": 226
     },
     {
-      "name": "Litecoin",
-      "symbol": "LTC",
-      "rank": 23
+      "name": "Ethena",
+      "symbol": "ENA",
+      "rank": 46
+    },
+    {
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "rank": 24
+    },
+    {
+      "name": "Aero",
+      "symbol": "AERO",
+      "rank": 116
+    },
+    {
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "rank": 129
     }
   ]
 }
