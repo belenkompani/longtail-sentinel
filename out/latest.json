@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T01:15:30+00:00",
-  "duration_s": 299.372309,
+  "generated_at": "2026-12-23T02:57:23+00:00",
+  "duration_s": 295.722968,
   "network": "solana",
-  "rpc_slot": 484813480,
+  "rpc_slot": 484841685,
   "market_context": {
-    "total_mcap_usd": 1763656665254.8252,
-    "mcap_change_24h": 0.6293888658252625,
+    "total_mcap_usd": 1764716919019.4976,
+    "mcap_change_24h": 0.15829813572869655,
     "active_cryptocurrencies": 20648,
     "source": {
       "label": "CoinGecko /global",
@@ -34,14 +34,14 @@
       "symbol": "pump",
       "name": "Pump.fun",
       "rank": 67,
-      "price_usd": 0.00255013,
-      "market_cap": 886805998,
-      "volume_24h": 101119554,
-      "liquidity_ratio": 0.1140266915515382,
-      "change_24h": -1.72035,
-      "change_7d": 11.0538,
-      "change_30d": -1.5629,
-      "ath_change": -71.08401,
+      "price_usd": 0.00249781,
+      "market_cap": 868612159,
+      "volume_24h": 103559502,
+      "liquidity_ratio": 0.11922409895715033,
+      "change_24h": -5.23842,
+      "change_7d": 8.9567,
+      "change_30d": -2.1199,
+      "ath_change": -71.67725,
       "mint_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "platforms": [
         "solana"
@@ -50,7 +50,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
         "decimals": 6,
-        "supply": 815609391966.6304,
+        "supply": 815592716489.9025,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
@@ -73,14 +73,14 @@
       "symbol": "sofid",
       "name": "SoFiUSD",
       "rank": 77,
-      "price_usd": 0.999496,
-      "market_cap": 714055958,
-      "volume_24h": 91420782,
-      "liquidity_ratio": 0.12803027686522014,
-      "change_24h": -0.03506,
-      "change_7d": -0.0036,
-      "change_30d": 0.0106,
-      "ath_change": -0.22543,
+      "price_usd": 0.999259,
+      "market_cap": 713919581,
+      "volume_24h": 92414741,
+      "liquidity_ratio": 0.12944699019258304,
+      "change_24h": -0.0253,
+      "change_7d": 0.0402,
+      "change_30d": 0.0338,
+      "ath_change": -0.24913,
       "mint_address": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
       "platforms": [
         "ethereum",
@@ -128,15 +128,15 @@
       "coin_id": "jupiter-exchange-solana",
       "symbol": "jup",
       "name": "Jupiter",
-      "rank": 79,
-      "price_usd": 0.194003,
-      "market_cap": 659505121,
-      "volume_24h": 33419816,
-      "liquidity_ratio": 0.05067408111907595,
-      "change_24h": 4.27931,
-      "change_7d": 7.8252,
-      "change_30d": -13.103,
-      "ath_change": -90.29993,
+      "rank": 80,
+      "price_usd": 0.191009,
+      "market_cap": 649776627,
+      "volume_24h": 33486847,
+      "liquidity_ratio": 0.051535936518073616,
+      "change_24h": 1.42707,
+      "change_7d": 6.5126,
+      "change_30d": -14.2471,
+      "ath_change": -90.44963,
       "mint_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "platforms": [
         "solana",
@@ -177,44 +177,44 @@
       "rank": 1
     },
     {
-      "name": "Hyperliquid",
-      "symbol": "HYPE",
-      "rank": 10
-    },
-    {
       "name": "Starknet",
       "symbol": "STRK",
       "rank": 100
     },
     {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "rank": 2
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "rank": 7
-    },
-    {
-      "name": "Sui",
-      "symbol": "SUI",
-      "rank": 34
-    },
-    {
-      "name": "Anonymous Cat",
-      "symbol": "ZCAT",
-      "rank": 821
-    },
-    {
       "name": "Ondo",
       "symbol": "ONDO",
-      "rank": 73
+      "rank": 74
     },
     {
-      "name": "Polkadot",
-      "symbol": "DOT",
-      "rank": 65
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "rank": 41
+    },
+    {
+      "name": "Aero",
+      "symbol": "AERO",
+      "rank": 118
+    },
+    {
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "rank": 64
+    },
+    {
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "rank": 16
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "rank": 207
+    },
+    {
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "rank": 847
     }
   ]
 }
