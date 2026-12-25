@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T01:14:26+00:00",
-  "duration_s": 401.605779,
+  "generated_at": "2026-12-25T02:58:17+00:00",
+  "duration_s": 295.536137,
   "network": "solana",
-  "rpc_slot": 485611966,
+  "rpc_slot": 485640338,
   "market_context": {
-    "total_mcap_usd": 1819466167767.0225,
-    "mcap_change_24h": 0.646092794612861,
+    "total_mcap_usd": 1822326122764.4287,
+    "mcap_change_24h": 0.5908619016914313,
     "active_cryptocurrencies": 20609,
     "source": {
       "label": "CoinGecko /global",
@@ -34,14 +34,14 @@
       "symbol": "pump",
       "name": "Pump.fun",
       "rank": 60,
-      "price_usd": 0.00318691,
-      "market_cap": 1107247549,
-      "volume_24h": 195700066,
-      "liquidity_ratio": 0.1767446368942019,
-      "change_24h": 15.2713,
-      "change_7d": 27.2505,
-      "change_30d": 31.5868,
-      "ath_change": -63.86353,
+      "price_usd": 0.00319853,
+      "market_cap": 1111672122,
+      "volume_24h": 202194349,
+      "liquidity_ratio": 0.18188307955068067,
+      "change_24h": 16.37678,
+      "change_7d": 24.6121,
+      "change_30d": 31.0032,
+      "ath_change": -63.73167,
       "mint_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "platforms": [
         "solana"
@@ -50,7 +50,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
         "decimals": 6,
-        "supply": 815292647407.2693,
+        "supply": 815283941902.5082,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
@@ -83,14 +83,14 @@
       "symbol": "sofid",
       "name": "SoFiUSD",
       "rank": 73,
-      "price_usd": 0.999524,
-      "market_cap": 758919952,
-      "volume_24h": 133257036,
-      "liquidity_ratio": 0.17558773576689415,
-      "change_24h": 0.01165,
-      "change_7d": 0.0327,
-      "change_30d": 0.0176,
-      "ath_change": -0.22267,
+      "price_usd": 0.99958,
+      "market_cap": 758962540,
+      "volume_24h": 132804772,
+      "liquidity_ratio": 0.1749819852769018,
+      "change_24h": 0.02781,
+      "change_7d": 0.0405,
+      "change_30d": 0.0299,
+      "ath_change": -0.21707,
       "mint_address": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
       "platforms": [
         "ethereum",
@@ -139,14 +139,14 @@
       "symbol": "jup",
       "name": "Jupiter",
       "rank": 81,
-      "price_usd": 0.198004,
-      "market_cap": 673572592,
-      "volume_24h": 35491077,
-      "liquidity_ratio": 0.05269079743078382,
-      "change_24h": 2.76063,
-      "change_7d": 2.6578,
-      "change_30d": -10.6212,
-      "ath_change": -90.09988,
+      "price_usd": 0.197761,
+      "market_cap": 673580642,
+      "volume_24h": 35881330,
+      "liquidity_ratio": 0.05326953858629447,
+      "change_24h": 3.1348,
+      "change_7d": 2.3708,
+      "change_30d": -9.7876,
+      "ath_change": -90.112,
       "mint_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "platforms": [
         "solana",
@@ -156,7 +156,7 @@
         "rpc": "https://solana-rpc.publicnode.com",
         "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
         "decimals": 6,
-        "supply": 6861485270.939154,
+        "supply": 6861485270.939092,
         "mint_authority": null,
         "freeze_authority": null,
         "explorer": "https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
@@ -187,19 +187,14 @@
       "rank": 11
     },
     {
-      "name": "Starknet",
-      "symbol": "STRK",
-      "rank": 93
-    },
-    {
       "name": "Official Trump",
       "symbol": "TRUMP",
       "rank": 122
     },
     {
-      "name": "Ondo",
-      "symbol": "ONDO",
-      "rank": 70
+      "name": "Starknet",
+      "symbol": "STRK",
+      "rank": 92
     },
     {
       "name": "Pump.fun",
@@ -207,24 +202,29 @@
       "rank": 60
     },
     {
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "rank": 148
+    },
+    {
+      "name": "Raydium",
+      "symbol": "RAY",
+      "rank": 111
+    },
+    {
       "name": "Venice Token",
       "symbol": "VVV",
       "rank": 47
     },
     {
-      "name": "Ondo US Dollar Yield",
-      "symbol": "USDY",
-      "rank": 36
+      "name": "GALA",
+      "symbol": "GALA",
+      "rank": 378
     },
     {
-      "name": "Lighter",
-      "symbol": "LIT",
-      "rank": 84
-    },
-    {
-      "name": "AntSeed",
-      "symbol": "ANTS",
-      "rank": 662
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "rank": 66
     }
   ]
 }
